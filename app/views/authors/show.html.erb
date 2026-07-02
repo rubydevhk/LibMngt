@@ -1,0 +1,15 @@
+<h2>
+    <%= @author.name%>
+</h2>
+
+<h3>Books</h3>
+
+<ul>
+    <% @author.books.each do |book| %>
+    <li>
+        <%= link_to book.title, book%>
+    </li>
+    <% end %>
+</ul>
+
+<%= link_to "Back", authors_path %>

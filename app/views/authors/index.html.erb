@@ -1,0 +1,11 @@
+<h2>Authors</h2>
+
+<%= link_to "Add Author", new_author_path%>
+
+<ul>
+    <% @author.each do |author|%>
+    <li>
+        <%= link_to author.name, author_path(author)%>
+    </li>
+    <%end%>
+</ul>

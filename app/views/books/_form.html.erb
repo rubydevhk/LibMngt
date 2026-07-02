@@ -1,0 +1,21 @@
+<%= form_with model: @book do |form|%>
+    <p>
+        <%= form.label :title%><br>
+
+        <%= form.text_field :title%>
+    </p>
+
+    <p>
+        <%= form.label :isbn%><br>
+
+        <%= form.text_field :isbn%>
+    </p>
+
+    <p>
+        <%= form.label :author%><br>
+
+        <%= form.collection_select :author_id, Author.all, :id, :name%>
+    </p>
+
+    <%= form.submit%>
+<% end %>
